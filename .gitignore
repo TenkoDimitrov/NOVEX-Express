@@ -1,0 +1,28 @@
+
+# Temporary and test files
+*.log
+*.tmp
+test.php
+test_database.php
+create_admin.php
+create_users.php
+
+# Combined code files
+ALL_PHP_FILES.txt
+ALL_CSS_FILES.txt
+
+# Environment and sensitive configuration
+.env
+.env.*
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.old
